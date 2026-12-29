@@ -16,7 +16,7 @@
 # pesado acontece no GitHub Actions e aqui so se acrescenta a camada que a
 # Vertra precisa (engines, ferramentas, codigo em /opt/openmausbot, patch do
 # SubQ e entrypoint).
-FROM ghcr.io/personed/openmausbot:sha-3f56ad8bd42e7f2e664cf010385d91d3b334144d
+FROM ghcr.io/personed/openmausbot:sha-1fc126329dba889947c1113e6f77d5b25dd372a1
 
 USER root
 

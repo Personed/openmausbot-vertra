@@ -1,3 +1,3 @@
-imagem: ghcr.io/personed/openmausbot:sha-3f56ad8bd42e7f2e664cf010385d91d3b334144d
-commit: 3f56ad8bd42e7f2e664cf010385d91d3b334144d
-atualizado_em: 2026-12-29T06:19:38Z
+imagem: ghcr.io/personed/openmausbot:sha-1fc126329dba889947c1113e6f77d5b25dd372a1
+commit: 1fc126329dba889947c1113e6f77d5b25dd372a1
+atualizado_em: 2026-12-29T06:32:11Z
